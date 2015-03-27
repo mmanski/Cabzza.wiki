@@ -13,10 +13,12 @@ In the first milestone we have to take care of some basic technical things like 
 ** Bootstrap, SASS and JS libraries research for Frontend Developers which is needed to start their work
 ** Research about place and technology we will use to compute and analyze data and send the output to the backend server
 ** Provide developer documentation which should consist following items:
+
 *** GitFlow documentation
 *** JIRA workflow documentation
 *** Deployment documentation - how to deploy the project to the specified server using Jenkins etc.
 *** Internal servers list, and How-to's
+
 ** Research about current solutions to the problem (existing applications)
 
 ## Milestone 2 (May-? 2015) `NOT YET STARTED`
