@@ -11,7 +11,7 @@ In the first milestone we have to take care of some basic technical things like 
     * Spring MVC research for Java developers which is needed to start their work
     * Bootstrap, SASS and JS libraries research for Frontend Developers which is needed to start their work
     * Research about place and technology we will use to compute and analyze data and send the output to the backend server
-    * Provide developer documentation which should consist following items:
+    * Provide developer documentation which should consist of the following items:
 
         * GitFlow documentation
         * JIRA workflow documentation
