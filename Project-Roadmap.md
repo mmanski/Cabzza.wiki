@@ -8,8 +8,7 @@ In the first milestone we have to take care of some basic technical things like 
 * Define end user profile(s) and his/their expectations
 * Project initial architecture - we have to plan initial project architecture which can handle planned features in the future  
 * Researches:
-
-** Spring MVC research for Java developers which is needed to start their work
+* * Spring MVC research for Java developers which is needed to start their work
 ** Bootstrap, SASS and JS libraries research for Frontend Developers which is needed to start their work
 ** Research about place and technology we will use to compute and analyze data and send the output to the backend server
 ** Provide developer documentation which should consist following items:
