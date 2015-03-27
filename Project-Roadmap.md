@@ -8,6 +8,7 @@ In the first milestone we have to take care of some basic technical things like 
 * Define end user profile(s) and his/their expectations
 * Project initial architecture - we have to plan initial project architecture which can handle planned features in the future  
 * Researches:
+
 ** Spring MVC research for Java developers which is needed to start their work
 ** Bootstrap, SASS and JS libraries research for Frontend Developers which is needed to start their work
 ** Research about place and technology we will use to compute and analyze data and send the output to the backend server
@@ -18,7 +19,7 @@ In the first milestone we have to take care of some basic technical things like 
 *** Internal servers list, and How-to's
 ** Research about current solutions to the problem (existing applications)
 
-## Milestone 2 (May-? 2015) _NOT YET STARTED_
+## Milestone 2 (May-? 2015) `NOT YET STARTED`
 In the second milestone we have to provide basic functionality for the end user which is a student. Assumptions:
 * We know how to start the development
 * Everyone is assigned to the certain work stream(s)
