@@ -1,7 +1,7 @@
 # Project Roadmap
 The Cabzza Project is divided into 5 main milestones. Each milestone will provide certain functionality to the project regarding planned features. These milestones are:
 
-## Milestone 1 (March-April 2015) _IN PROGRESS_
+## Milestone 1 (March-April 2015) `_IN PROGRESS_`
 In the first milestone we have to take care of some basic technical things like project infrastructure, network architecture, researches about technologies we can use etc. Main goals are:
 
 * Project infrastructure (integration and stable servers, Jenkins, Sonar, JIRA)
