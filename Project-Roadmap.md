@@ -1,7 +1,7 @@
 # Project Roadmap
 The Cabzza Project is divided into 5 main milestones. Each milestone will provide certain functionality to the project regarding planned features. These milestones are:
 
-## Milestone 1 (March-April 2015) `_IN PROGRESS_`
+## Milestone 1 (March-April 2015) `IN PROGRESS`
 In the first milestone we have to take care of some basic technical things like project infrastructure, network architecture, researches about technologies we can use etc. Main goals are:
 
 * Project infrastructure (integration and stable servers, Jenkins, Sonar, JIRA)
@@ -24,23 +24,24 @@ In the second milestone we have to provide basic functionality for the end user 
 * Everyone is assigned to the certain work stream(s)
 * Researches from the previous milestone are done
 * We are basing on the planned project architecture
+
 Main goals are:
 * Provide a form which allow the end user to type the information on which our analysis will be basing on to produce the output
 * Show the step by step solution to the problem (like Wolframalpha computations)
 * Show the result containing analysis and related graphs 
 
-## Milestone 3 (?) _NOT YET STARTED_
+## Milestone 3 (?) `NOT YET STARTED`
 In the third milestone we have to provide User Management handling in preparation to introduce the business functionality. Main goals:
 * Plan what should a user profile contain
 * Introduce authentication and authorization mechanisms
 * Integrate the User Management with the existing functionality and technology stack
  
-## Milestone 4 (?) _NOT YET STARTED_
+## Milestone 4 (?) `NOT YET STARTED`
 In the fourth milestone we have to introduce functionality for business use cases. Main goals are:
 * Plan and develop a way for getting the stock data from trusted sources
 * Add business functionality integrated with User Management that can import selected stock ratings form the selected data source(s) 
 
-## Milestone 5(?) _NOT YET STARTED_ _POTENTIAL_
+## Milestone 5(?) `NOT YET STARTED` `POTENTIAL`
 In the fifth milestone our goal is to provide scientific functionality which can analyze stock ratings in the past and learn from it to improve our analysis in the business use case. Main goals:
 * Introduce learning mechanism 
 * Introduce analysis on the big chunks of data with usage of some learning mechanisms 
