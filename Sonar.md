@@ -10,6 +10,7 @@ Code analysis can be started using jenkins job. It's analyzing only things relat
 
 Sample analysis report can be found here: 
 http://178.62.94.114:9000/dashboard/index?id=com.Cabbza
+
 Issues:
 http://178.62.94.114:9000/issues/search#resolved=false
 
