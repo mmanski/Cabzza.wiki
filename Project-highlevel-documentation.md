@@ -39,6 +39,8 @@ Our system will be tracking the entire stock and performing analysis using f.e. 
 
 
 ## Development
+
+![Integration environemnt](http://pl.tinypic.com/r/5n22hh/8)
 Architektura systemu:
 aplikacja <-> R serwer 
 autentykacja
