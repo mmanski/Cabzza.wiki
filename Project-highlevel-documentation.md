@@ -41,27 +41,19 @@ Our system will be tracking the entire stock and performing analysis using f.e. 
 ## Development
 
 ![Integration environment](http://oi60.tinypic.com/5n22hh.jpg)
-Architektura systemu:
-aplikacja <-> R serwer 
-autentykacja
-autoryzacja
-
-
-
+We use continuous integration as well as code quality tools. 
 
 ## Production
 
 
 
-Użyte technologie:
-spring MVC
-spring security
-bootstrap
-sass
-R server
-apache akka
-jenkins 
-sonar qube
-jira
-git hub
-compass
+# Technologies used / to be used
+* Spring MVC
+* Spring Security
+* Spring Data
+* Bootstrap
+* Sass
+* R
+* Apache Akka
+* Jenkins 
+* Sonar qube
