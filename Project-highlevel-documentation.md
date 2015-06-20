@@ -44,7 +44,7 @@ Our system will be tracking the entire stock and performing analysis using f.e. 
 We use continuous integration as well as code quality tools. 
 
 ## Production
-
+![Integration environment](http://oi62.tinypic.com/14b2ck1.jpg)
 
 
 # Technologies used / to be used
@@ -57,3 +57,4 @@ We use continuous integration as well as code quality tools.
 * Apache Akka
 * Jenkins 
 * Sonar qube
+* Varnish
