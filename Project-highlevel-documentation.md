@@ -5,7 +5,7 @@ The main target groups are students, stockjobbers and potentially scientists. Fo
 
 ## Students
      
-There is a lack of tools which allow the student to learn how to copmpute such analysis. Using our tool every student will learn how to perform portfolio analysis using preset data or provided on his own. Output presentation will consist of nice-looking step by step solution of such analysis like one Wolframalpha etc.
+There is a lack of tools which allow the student to learn how to copmpute such analysis. Using our tool every student will learn how to perform portfolio analysis using preset data or provided on his own. Output presentation will consist of nice-looking step by step solution of such analysis like on Wolframalpha etc.
 
 ## Stockjobbers
 
