@@ -32,13 +32,13 @@ Main goals are:
 * Show the step by step solution to the problem (like Wolframalpha computations)
 * Show the result containing analysis and related graphs 
 
-## Milestone 3 (September 2015 - January 2016) `NOT YET STARTED`
+## Milestone 3 (September - December 2015) `NOT YET STARTED`
 In the third milestone we have to provide User Management handling in preparation to introduce the business functionality. Main goals:
 * Plan what should a user profile contain
 * Introduce authentication and authorization mechanisms
 * Integrate the User Management with the existing functionality and technology stack
  
-## Milestone 4 (?) `NOT YET STARTED`
+## Milestone 4 (December 2015 - February 2016) `NOT YET STARTED`
 In the fourth milestone we have to introduce functionality for business use cases. Main goals are:
 * Plan and develop a way for getting the stock data from trusted sources
 * Add business functionality integrated with User Management that can import selected stock ratings form the selected data source(s) 
