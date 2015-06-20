@@ -11,7 +11,7 @@ There is a lack of tools which allow the student to learn how to copmpute such a
 
 This is the main part of our application. It will be using up to date data from external services containing daily rate of return for selected company / action. User will be able to configure it's own parameters such as risk factor and considerable return. After performing analysis a stockjobber will be able to determine wheter it is prfitable to buy desired actions of selected company or not. The output will consist of few chart visualising the profitability of selected portfolio with provided configuration.
 
-User will be able to register and save it's portfolios. These portfolios will be tracked by our system and when some portfolio starts being prfitable, the stockjobber will get a notification.
+User will be able to register and save it's portfolios. These portfolios will be tracked by our system and when some portfolio starts being profitable, the stockjobber will get a notification.
 
 ## Scientists
 
