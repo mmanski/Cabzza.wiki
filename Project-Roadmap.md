@@ -1,7 +1,7 @@
 # Project Roadmap
 The Cabzza Project is divided into 5 main milestones. Each milestone will provide certain functionality to the project regarding planned features. These milestones are:
 
-## Milestone 1 (March-April 2015) `IN PROGRESS`
+## Milestone 1 (March-April 2015) `DONE`
 In the first milestone we have to take care of some basic technical things like project infrastructure, network architecture, researches about technologies we can use etc. Main goals are:
 
 * Project infrastructure (integration and stable servers, Jenkins, Sonar, JIRA)
@@ -20,7 +20,7 @@ In the first milestone we have to take care of some basic technical things like 
 
     * Research about current solutions to the problem (existing applications)
 
-## Milestone 2 (May-? 2015) `NOT YET STARTED`
+## Milestone 2 (May-September 2015) `IN PROGRESS`
 In the second milestone we have to provide basic functionality for the end user which is a student. Assumptions:
 * We know how to start the development
 * Everyone is assigned to the certain work stream(s)
@@ -32,7 +32,7 @@ Main goals are:
 * Show the step by step solution to the problem (like Wolframalpha computations)
 * Show the result containing analysis and related graphs 
 
-## Milestone 3 (?) `NOT YET STARTED`
+## Milestone 3 (September 2015 - January 2016) `NOT YET STARTED`
 In the third milestone we have to provide User Management handling in preparation to introduce the business functionality. Main goals:
 * Plan what should a user profile contain
 * Introduce authentication and authorization mechanisms
